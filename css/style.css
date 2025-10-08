@@ -1,0 +1,1180 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=Roboto+Slab:wght@100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Orbitron:wght@400..900&family=Playwrite+AU+SA:wght@100..400&family=Space+Grotesk:wght@300..700&family=Yuji+Boku&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  line-height: 1.6;
+  background-color: #ffe8c4;
+  color: #333;
+}
+
+/* HEADER */
+header {
+  font-family: 'Space Grotesk', sans-serif;
+  background: #24242f;
+  color: #fff;
+  padding: 0.5rem 3rem;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.header-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* BANNER */
+.hero-banner {
+  width: 100%;
+  height: 80vh;
+  background: url('../imagens/2040x1058_homepage_image_1.webp') no-repeat center
+    center;
+  background-size: cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  text-align: center;
+  color: #fff;
+}
+
+.hero-banner::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 80%;
+  padding: 20px;
+}
+
+.hero-content h1 {
+  font-family: 'Montserrat';
+  font-size: 2.5rem;
+  font-weight: bold;
+  text-transform: none;
+  line-height: 1.3;
+  color: #ffffff;
+  margin-bottom: 20px;
+}
+.hero-content span {
+  color: #fad092; /* destacar as palavras animadas */
+}
+
+.btn-hero {
+  background: #ffffffcd;
+  color: #000;
+  padding: 0.9rem 2rem;
+  border-radius: 15px;
+  font-size: 1.1rem;
+  font-family: 'Montserrat';
+  font-weight: bold;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  display: inline-block;
+  margin-top: 30px;
+}
+
+.btn-hero:hover {
+  background: #fff;
+  transform: scale(1.05);
+}
+@media (max-width: 768px) {
+  .hero-banner {
+    height: 60vh;
+  }
+
+  .hero-content h1 {
+    font-size: 1.8rem;
+  }
+}
+
+.logo h1 {
+  font-size: 1.5rem;
+  color: #ff5e57;
+}
+
+.navbar-nav .nav-link.active {
+  color: #ffffff !important;
+  font-weight: bold;
+}
+
+.navbar ul {
+  position: relative;
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: #fad092;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.navbar a:hover {
+  color: #fff;
+}
+
+.navbar {
+  position: relative;
+}
+
+.fa.fa-search {
+  color: #fad092;
+  cursor: pointer;
+}
+.fa.fa-search a:hover {
+  color: #fff;
+}
+@keyframes pulse {
+  0% {
+    transform: scaleX(1);
+  }
+  50% {
+    transform: scaleX(1.2);
+  }
+  100% {
+    transform: scaleX(1);
+  }
+}
+
+#nav-underline.pulse {
+  animation: pulse 0.3s ease;
+}
+
+/* CX PESQUISA */
+.search-box {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  margin-top: 5px;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 8px 12px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+  z-index: 1050;
+  width: 250px;
+}
+.search-box.hidden {
+  display: none;
+}
+.search-box input {
+  flex: 1;
+  border: none;
+  border-bottom: 2px solid #fad092;
+  padding: 4px 6px;
+  outline: none;
+}
+.search-box button {
+  background: none;
+  border: none;
+  font-size: 18px;
+  cursor: pointer;
+}
+.search-count {
+  display: block;
+  font-size: 12px;
+  color: #666;
+  margin-top: 2px;
+  width: 100%;
+}
+.highlight {
+  background: #fad092;
+  font-weight: bold;
+  border-radius: 3px;
+  padding: 0 2px;
+}
+
+/* SECTIONS */
+section {
+  padding: 4rem 2rem;
+  max-width: 1200px;
+  margin: auto;
+}
+
+h1 {
+  font-size: 28px !important;
+  font-family: 'Monserat';
+  text-align: center;
+  margin-bottom: 2rem;
+  color: #1e1e2f;
+}
+p,
+small {
+  color: #fff;
+  font-family: 'Roboto Slab';
+}
+.testemunho {
+  color: #fad092;
+}
+
+/* LINHA FREQUENCIA */
+.wave-canvas {
+  width: 100%;
+  height: 100px;
+  display: block;
+  background-color: transparent;
+}
+
+@keyframes waveShift1 {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-60px);
+  }
+}
+
+@keyframes waveShift2 {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-120px);
+  }
+}
+
+/* FLIP CARDS */
+.flip-cards-container {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+  margin: 3rem auto;
+}
+
+.flip-card {
+  width: 300px;
+  height: 350px;
+  perspective: 1000px;
+  cursor: pointer;
+}
+
+.flip-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transition: transform 0.8s;
+  transform-style: preserve-3d;
+  border-radius: 15px;
+}
+
+.flip-card.flipped .flip-inner {
+  transform: rotateY(180deg);
+}
+
+.flip-front,
+.flip-back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  backface-visibility: hidden;
+  border-radius: 15px;
+  overflow: hidden;
+}
+
+.flip-front img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 15px;
+}
+
+.flip-back {
+  background: linear-gradient(135deg, #1e1e1e, #2c2c2c);
+  color: #fad092;
+  padding: 1.5rem;
+  transform: rotateY(180deg);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+.flip-back h3 {
+  font-size: 1.4rem;
+  margin-bottom: 1rem;
+  color: #fad092;
+}
+
+.flip-back p {
+  font-size: 1rem;
+  color: #ffffff;
+  line-height: 1.6;
+}
+.flip-front img {
+  transition: transform 0.4s ease, filter 0.4s ease;
+}
+
+.flip-card:hover .flip-front img {
+  transform: scale(1.05);
+  filter: brightness(1.1);
+}
+
+.flip-front::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 50%;
+  height: 100%;
+  background: linear-gradient(
+    120deg,
+    transparent,
+    rgba(255, 255, 255, 0.3),
+    transparent
+  );
+  transform: skewX(-20deg);
+  transition: left 0.5s ease;
+  pointer-events: none;
+}
+
+.flip-card:hover .flip-front::before {
+  left: 120%;
+}
+.flip-back::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 50%;
+  height: 100%;
+  background: linear-gradient(
+    120deg,
+    transparent,
+    rgba(255, 255, 255, 0.2),
+    transparent
+  );
+  transform: skewX(-20deg);
+  transition: left 0.5s ease;
+  pointer-events: none;
+  z-index: 0;
+}
+.flip-card.flipped:hover .flip-back::before {
+  left: 120%;
+}
+.flip-back {
+  position: relative;
+  z-index: 1;
+}
+.flip-back h3,
+.flip-back p {
+  position: relative;
+  z-index: 2;
+}
+
+/* PROFESSORES */
+.professores-carousel {
+  position: relative;
+  margin: 40px 0;
+  overflow: hidden;
+  width: 100%;
+}
+
+/* SLIDES DO CARROSSEL */
+.professores-slides {
+  display: block;
+  position: relative;
+  height: auto; /* altura ajusta-se ao conteúdo */
+  min-height: 500px; /* garante altura mínima em desktop */
+}
+
+.professor-slide {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  transition: opacity 0.8s ease;
+  padding: 15px;
+  box-sizing: border-box;
+}
+
+.professor-slide.active {
+  opacity: 1;
+  z-index: 10;
+}
+
+.professor-content {
+  display: flex;
+  background: linear-gradient(145deg, #1f1f1f, #2a2a2a);
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+  height: 100%;
+}
+
+.professor-image {
+  flex: 0 0 40%;
+  position: relative;
+  overflow: hidden;
+}
+
+.professor-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+  transition: transform 0.5s ease;
+}
+
+.professor-content:hover .professor-image img {
+  transform: scale(1.05);
+}
+
+.professor-info {
+  flex: 0 0 60%;
+  padding: 30px;
+  color: #eee;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.professor-info h3 {
+  font-size: 1.8rem;
+  margin-bottom: 0.5rem;
+  color: #fff;
+  font-weight: bold;
+}
+
+.professor-info .specialty {
+  font-size: 1.1rem;
+  color: #fad092;
+  margin-bottom: 1.5rem;
+  display: block;
+  font-weight: 500;
+}
+
+.professor-info p {
+  color: #fff;
+  font-size: 1rem;
+  line-height: 1.7;
+  margin-bottom: 1.5rem;
+}
+
+.professor-info .btn {
+  display: inline-block;
+  background: #fad092 !important;
+  color: #000 !important;
+  padding: 0.6rem 1.5rem;
+  border-radius: 8px;
+  font-weight: bold;
+  text-decoration: none;
+  transition: background 0.3s ease;
+  align-self: flex-start;
+  border: none;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.professor-info .btn:hover {
+  background: #ffbe57 !important;
+}
+
+/* BOTÕES DE NAVEGAÇÃO */
+.carousel-nav {
+  display: flex !important;
+  justify-content: center;
+  margin-top: 25px;
+  gap: 15px;
+  z-index: 20;
+  position: relative;
+}
+
+.carousel-nav button {
+  background: #fad092;
+  border: none;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  font-size: 1.5rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+  color: #000;
+  font-weight: bold;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.carousel-nav button:hover {
+  background: #ffbe57;
+  transform: scale(1.1);
+}
+
+/* THUMBNAILS */
+.professores-thumbnails {
+  display: flex !important;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 25px;
+  list-style: none;
+  padding: 0;
+  z-index: 20;
+  position: relative;
+}
+
+.professores-thumbnails li {
+  flex: 0 0 auto;
+}
+
+.professores-thumbnails label {
+  display: block;
+  width: 70px;
+  height: 70px;
+  border-radius: 10px;
+  overflow: hidden;
+  cursor: pointer;
+  border: 3px solid transparent;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.professores-thumbnails label:hover,
+.professores-thumbnails label.active {
+  border-color: #fad092;
+  transform: scale(1.1);
+}
+
+.professores-thumbnails img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* RESPONSIVIDADE - MOBILE */
+@media (max-width: 768px) {
+  .professores-slides {
+    height: auto !important;
+    min-height: 600px;
+  }
+
+  .professor-slide {
+    position: relative; /* evita sobreposição */
+  }
+
+  .professor-content {
+    flex-direction: column;
+    height: auto;
+  }
+
+  .professor-image {
+    flex: 0 0 300px;
+    width: 100%;
+  }
+
+  .professor-info {
+    flex: 1;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between; /* força botão a ficar no fundo */
+    overflow-y: auto;
+  }
+
+  .professor-info h3 {
+    font-size: 1.5rem;
+  }
+
+  .professor-info p {
+    font-size: 0.9rem;
+  }
+
+  .professores-thumbnails label {
+    width: 50px;
+    height: 50px;
+  }
+
+  .carousel-nav button {
+    width: 45px;
+    height: 45px;
+    font-size: 1.3rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .professor-image {
+    flex: 0 0 180px;
+  }
+
+  .professor-info {
+    padding: 12px;
+  }
+
+  .professor-info h3 {
+    font-size: 1.3rem;
+  }
+
+  .professores-thumbnails {
+    gap: 8px;
+  }
+
+  .professores-thumbnails label {
+    width: 45px;
+    height: 45px;
+  }
+
+  .carousel-nav button {
+    width: 40px;
+    height: 40px;
+    font-size: 1.2rem;
+  }
+
+  .professor-info .btn {
+    padding: 0.5rem 1rem;
+    font-size: 0.85rem;
+    align-self: center;
+    margin-top: 1rem;
+    flex-shrink: 0;
+  }
+}
+
+/* ANIMAÇÕES */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.professor-slide {
+  animation: fadeIn 0.8s ease;
+}
+
+@media (max-width: 768px) {
+  .professores-slides {
+    height: 500px; /* mantém altura fixa */
+    overflow: hidden; /* garante que nada salta para fora */
+  }
+
+  .professor-slide {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    overflow-y: auto; /* scroll interno se o texto for grande */
+  }
+
+  .professor-content {
+    flex-direction: column;
+    height: 100%;
+  }
+
+  .professor-image {
+    flex: 0 0 200px; /* reduz a altura da imagem em mobile */
+    width: 100%;
+  }
+
+  .professor-info {
+    flex: 1;
+    padding: 15px;
+    overflow-y: auto; /* também permite scroll só na parte do texto */
+  }
+}
+
+/* FEEDBACK */
+.feedback-section {
+  text-align: center;
+  background: #1e1e1e;
+  color: #fad092;
+  text-align: center;
+  padding: 4rem 2rem;
+  width: 100%;
+  min-height: 350px; /* garante espaço para mensagens maiores */
+  position: relative;
+  overflow: hidden;
+  border-radius: 200px;
+}
+
+.feedback-section h1 {
+  font-size: 2.5rem;
+  margin-bottom: 3rem;
+  color: #fff;
+  position: relative;
+}
+
+.feedback-carousel {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.feedback {
+  min-width: 100%;
+  opacity: 0;
+  transition: opacity 0.6s ease;
+  position: absolute;
+  top: 0;
+  left: 0;
+  padding: 2rem;
+  box-sizing: border-box;
+}
+
+.feedback.active {
+  opacity: 1;
+  position: relative;
+}
+
+.testemunho {
+  font-size: 1.3rem;
+  font-style: italic;
+  line-height: 1.6;
+  color: #fff;
+  position: relative;
+}
+
+.testemunho::before,
+.testemunho::after {
+  font-family: Georgia, serif;
+  font-size: 3rem;
+  color: #fad092;
+  opacity: 0.5;
+  position: absolute;
+}
+
+.testemunho::before {
+  content: '“';
+  left: -1rem;
+  top: -1.2rem;
+}
+
+.testemunho::after {
+  content: '”';
+  right: -1rem;
+  bottom: -1.2rem;
+}
+
+.feedback small {
+  display: block;
+  margin-top: 1.5rem;
+  font-weight: bold;
+  color: #fad092;
+}
+
+/* FEEDBACK SECTION */
+.feedback-section {
+  text-align: center;
+  background: #1e1e1e;
+  color: #fad092;
+  padding: 4rem 2rem;
+  width: 100%;
+  position: relative;
+  overflow: hidden;
+  border-radius: 250px;
+  margin: 3rem 0;
+}
+
+.feedback-section h2 {
+  font-size: 2.5rem;
+  margin-bottom: 3rem;
+  color: #fff;
+  position: relative;
+  font-weight: 700;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.feedback-carousel {
+  position: relative;
+  max-width: 800px;
+  margin: 0 auto;
+  min-height: 250px;
+}
+
+.feedback {
+  width: 100%;
+  opacity: 0;
+  transition: opacity 1s ease;
+  position: absolute;
+  top: 0;
+  left: 0;
+  padding: 0 2rem;
+  box-sizing: border-box;
+}
+
+.feedback.active {
+  opacity: 1;
+  position: relative;
+}
+
+.testemunho {
+  font-size: 1.3rem;
+  font-style: italic;
+  line-height: 1.6;
+  color: #fff;
+  position: relative;
+  padding: 0;
+  margin: 0 0 1.5rem 0;
+  font-family: 'Roboto Slab', serif;
+}
+
+.testemunho::before,
+.testemunho::after {
+  font-family: Georgia, serif;
+  font-size: 3rem;
+  color: #fad092;
+  opacity: 0.7;
+  line-height: 0;
+  position: relative;
+}
+
+.testemunho::before {
+  content: '“';
+  margin-right: 8px;
+  top: 0.8rem;
+}
+
+.testemunho::after {
+  content: '”';
+  margin-left: 8px;
+  top: 2rem;
+}
+
+.feedback small {
+  display: block;
+  font-weight: bold;
+  color: #fad092;
+  font-size: 1.2rem;
+  font-family: 'Montserrat', sans-serif;
+}
+
+/* RESPONSIVIDADE */
+@media (max-width: 768px) {
+  .feedback-section {
+    padding: 3rem 1.5rem;
+    border-radius: 15px;
+    margin: 2rem 0;
+  }
+
+  .feedback-section h2 {
+    font-size: 2rem;
+    margin-bottom: 2.5rem;
+  }
+
+  .testemunho {
+    font-size: 1.1rem;
+    line-height: 1.5;
+  }
+
+  .testemunho::before,
+  .testemunho::after {
+    font-size: 2.5rem;
+  }
+
+  .testemunho::before {
+    top: 0.6rem;
+  }
+
+  .testemunho::after {
+    top: 1.8rem;
+  }
+
+  .feedback small {
+    font-size: 1.1rem;
+  }
+
+  .feedback-carousel {
+    min-height: 220px;
+  }
+
+  .feedback {
+    padding: 0 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .feedback-section {
+    padding: 2.5rem 1rem;
+  }
+
+  .feedback-section h2 {
+    font-size: 1.8rem;
+  }
+
+  .testemunho {
+    font-size: 1rem;
+  }
+
+  .testemunho::before,
+  .testemunho::after {
+    font-size: 2rem;
+  }
+
+  .testemunho::before {
+    margin-right: 5px;
+    top: 0.5rem;
+  }
+
+  .testemunho::after {
+    margin-left: 5px;
+    top: 1.5rem;
+  }
+
+  .feedback small {
+    font-size: 1rem;
+  }
+}
+
+/* BOTÕES AÇÃO */
+.marcar,
+.visitar,
+.eventos {
+  margin-top: 2rem;
+  text-align: center;
+}
+
+.btn {
+  position: relative;
+  display: inline-block;
+  background: #3d3d3d !important;
+  color: white !important;
+  padding: 0.75rem 2rem;
+  border: none;
+  border-radius: 10px;
+  text-decoration: none;
+  font-family: 'Montserrat' !important;
+  font-weight: bold !important;
+  overflow: hidden;
+  z-index: 1;
+  transition: transform 0.3s ease;
+}
+
+.btn::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 0;
+  height: 0;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  transition: width 0.4s ease, height 0.4s ease;
+  z-index: 0;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+}
+
+.btn:hover::after {
+  width: 200%;
+  height: 500%;
+}
+
+/* EVENTOS */
+
+.workshops-section h1 {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 3rem;
+  color: #2a2a2a;
+}
+
+.workshop-list {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.workshop {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #2a2a2a;
+  border-left: 5px solid #fad092;
+  padding: 1.5rem 2rem;
+  border-radius: 10px;
+  transition: transform 0.3s ease;
+  box-shadow: 0 0 10px rgba(250, 208, 146, 0.1);
+}
+
+.workshop:hover {
+  transform: scale(1.02);
+  box-shadow: 0 0 15px rgba(250, 208, 146, 0.3);
+}
+
+.workshop-info h3 {
+  margin-bottom: 0.5rem;
+  font-size: 1.5rem;
+  color: #fff;
+}
+
+.workshop-info p {
+  color: #efefef;
+  margin: 0.2rem 0;
+  font-size: 1rem;
+}
+
+.btn-comprar {
+  background: #fad092e3 !important;
+  color: #000 !important;
+  padding: 0.6rem 1.5rem;
+  border-radius: 6px;
+  font-weight: bold;
+  transition: 0.3s ease;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.btn-comprar:hover {
+  background: #fad092 !important;
+  color: #000;
+}
+
+/* CONTACTOS */
+.contactos {
+  color: #000;
+}
+
+.info-contactos {
+  text-align: center;
+  margin-top: 2rem;
+  font-size: 1.1rem;
+}
+
+.info-contactos a {
+  color: #000;
+  text-decoration: none;
+}
+
+.info-contactos a:hover {
+  text-decoration: underline;
+}
+.info-contactos {
+  max-width: 600px;
+  margin: 2rem auto;
+  background: #fff7f0;
+  padding: 1.5rem 2rem;
+  border-radius: 15px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.info-contactos:hover {
+  transform: scale(1.02);
+}
+
+/* FOOTER */
+footer {
+  background: #24242f;
+  color: white;
+  padding: 2rem 1rem;
+  text-align: center;
+}
+
+footer img {
+  width: 200px;
+  height: auto;
+  margin: 1rem 0;
+}
+
+footer .social-icons {
+  margin: 1rem 0;
+}
+
+footer .social-icons a {
+  color: white;
+  font-size: 1.5rem;
+  margin: 0 0.75rem;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+footer .social-icons a:hover {
+  transform: scale(1.2);
+  color: #fad092;
+}
+
+footer p {
+  color: white;
+  font-size: 0.9rem;
+  margin-top: 1rem;
+}
+
+footer a {
+  color: white;
+  text-decoration: none;
+}
+
+footer a:hover {
+  color: #fad092;
+  text-decoration: underline;
+}
+
+/* RESPONSIVO */
+@media (max-width: 768px) {
+  .header-container {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .navbar ul {
+    flex-direction: column;
+    gap: 0.5rem;
+    margin-top: 1rem;
+  }
+
+  .intro-columns {
+    flex-direction: column;
+  }
+
+  .professores {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .feedback-alunos {
+    flex-direction: column;
+  }
+}
+#btn-topo {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  z-index: 100;
+  background-color: #fad092;
+  color: #3d3d3d;
+  border: none;
+  border-radius: 50%;
+  padding: 0.8rem 1rem;
+  font-size: 1.2rem;
+  cursor: pointer;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+  display: none;
+  transition: background 0.3s, transform 0.3s;
+}
+
+#btn-topo:hover {
+  background-color: #ffbb55;
+  transform: scale(1.1);
+}
